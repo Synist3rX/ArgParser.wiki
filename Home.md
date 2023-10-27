@@ -17,6 +17,12 @@ Además:
 * Si existe uno o más argumentos con la misma regla, solo se tomará en cuenta la primera coincidencia.
 * Es posible utilizar más de una regla para un mismo tipo de argumento. Esto es, agregando la misma regla a más de uno de los 3 tipos de reglas, de esta forma, podría ser válido, por ejemplo: '-w wordlist' y '-w = wordlist'.
 
+## Acciones futuras:
+
+* Implementar funcionalidad de Auto Generación de help. Extensión de rules.
+* Implementar selección de Argumentos Obligatorios. Extensión de rules.
+
+
 ## Ejemplos de Uso:
 
 Creando tus propias reglas, Ejemplo:
